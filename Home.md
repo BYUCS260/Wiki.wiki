@@ -1,1 +1,1 @@
-Welcome to the Wiki wiki!
+This wiki contains tutorials and information for CS 260
