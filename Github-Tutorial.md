@@ -1,65 +1,39 @@
+# Github Tutorial (Getting Started)
 
+### If you really want to get started learning to utilize git, check out this [tutorial](https://try.github.io/levels/1/challenges/1)
 
-<html>
-<head>
-<title> Git tutorial</title>
-</head>
-<body>
-<h1> How to <a href="https://help.github.com/articles/set-up-git/">set up Git</a> for your Web Programming projects (and everything else)</h1>
-<ol>
-<li>
-Download git for <a href="http://git-scm.com/downloads">your OS</a>.  It should be installed on most servers.  On the koding.com nodes type
-<pre>
-which git
-</pre>
-If you dont see it in your path (/usr/bin/git) try
-<pre>
-sudo yum install git.x86_64
-</pre>
-<li>
-Tell Git your name so your commits will be properly labeled.
+But, to get you started here are some basic steps so that you can begin working on your labs:
+
+1. Check to see if you already have git installed by entering `git` into your terminal
+1. If not, Download git for <a href="http://git-scm.com/downloads">your OS</a>.
+1. Tell Git your name so your commits will be properly labeled.
 <pre>
 git config --global user.name "YOUR NAME"
 git config --global user.email "YOUR EMAIL"
 </pre>
-<li> Create an <a href="https://github.com">account</a> at github.com.
-<!--
-<li> <a href="https://help.github.com/articles/generating-ssh-keys/">Generate ssh keys</a>
-<pre>
-ssh-keygen -t rsa -C "your_email@example.com"
-(Answer the questions)
-eval "$(ssh-agent -s)"
-ssh-add ~/.ssh/id_rsa
-</pre>
-<li> Edit your ~/.ssh/id_rsa.pub file and copy it to your clipboard
-<li> Log into github in your browser and do the following
-<ul>
-<li>In the top right corner of any page, click settings.
-<li> SSH keysIn the user settings sidebar, click SSH keys.
-<li>SSH Key buttonClick Add SSH key.
-<li> In the Title field, add a descriptive label for the new key. For example, if you're using a personal Mac, you might call this key "Personal MacBook Air".
-<li> Paste your key into the "Key" field.
-<li> Click the add key button.
-<li> Confirm the action by entering your GitHub password.
-</ul>
-<li> Make sure everything is set up correctly
-<pre>
-ssh -T git@github.com
-# Attempts to ssh to GitHub
-# You may see this warning:
+1. Create an <a href="https://github.com">account</a> at github.com.
 
-# The authenticity of host 'github.com (207.97.227.239)' can't be established.
-# RSA key fingerprint is 16:27:ac:a5:76:28:2d:36:63:1b:56:4d:eb:df:a6:48.
-# Are you sure you want to continue connecting (yes/no)?
-yes
-#Don't worry! This is supposed to happen. Verify that the fingerprint in your terminal matches the one we've provided up above, and then type "yes."
+### If you're going to be doing a lab, you'll want to make sure to utilize the link for that lab to get started.
 
-# Hi username! You've successfully authenticated, but GitHub does not
-# provide shell access.
-</pre>
--->
-<li> Go to your github.com tab in your web browser, login to your git account, click on the repositories button and the green "New" button to create a new repository.  The following page will show you how to set up your project from the command line.
-<li> Enter the following commands to set up the project
+1. Once you "Accept the assignment" on github classroom, it will create a new repository for you and grant you access to it on github. In order to get going working on the lab there are a few steps you should take.
+1. [Clone the repository](https://help.github.com/articles/cloning-a-repository/#platform-linux) to your preferred working environment, as well as your EC2 server (if you don't prefer to work there), and [rename the folder](http://www.liamdelahunty.com/tips/linux_rename_directory.php) to be lab1 (or lab2, etc).
+1. Now you should be ready to work! Utilize the readme.md on github to get some instructions, you could try reading it in a text editor... but it gets confusing.
+1. While you work, utilize the following sequence to upload your files to github:
+```
+git status (lists files that were changed)
+git add [file names to add/update]
+git commit -m "[message describing what changes were made briefly]"
+git push
+```
+1. Once you finish working, make sure to update github once more, and then submit to learningsuite a link to the live running lab. Since you followed this like an awesome person, we already have the link to your code.
+
+
+
+----
+
+##### If you're not working on a lab yet: 
+1. Go to your github.com tab in your web browser, login to your git account, click on the repositories button and the green "New" button to create a new repository.  The following page will show you how to set up your project from the command line.
+1. Enter the following commands to set up the project
 <pre>
 git init
 git add .
@@ -67,10 +41,7 @@ git commit -m 'First Commit'
 git remote add origin https://github.com/yourUserName/projectname.git
 git push -u origin master
 </pre>
-<li> Now you should be able to see your project files in the github.com browser window.
-<li> If you change something in the github.com version, you can update the copy on your ec2 web server with "git pull".
-<li> You may want to use a gui editor like <a href="http://www.sublimetext.com/2">sublime 2</a> on your laptop.  Then push the updates to github and pull them down on your server.
-</ol>
-</body>
-</html>
+1. Now you should be able to see your project files in the github.com browser window.
+
+
 
