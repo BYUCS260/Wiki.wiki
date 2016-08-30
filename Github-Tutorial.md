@@ -1,5 +1,3 @@
-# Github Tutorial (Getting Started)
-
 ### If you really want to get started learning to utilize git, check out this [tutorial](https://try.github.io/levels/1/challenges/1)
 
 But, to get you started here are some basic steps so that you can begin working on your labs:
