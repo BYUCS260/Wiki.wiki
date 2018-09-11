@@ -29,17 +29,6 @@ git push
 
 ----
 
-##### If you're not working on a lab yet: 
-1. Go to your github.com tab in your web browser, login to your git account, click on the repositories button and the green "New" button to create a new repository.  The following page will show you how to set up your project from the command line.
-1. Enter the following commands to set up the project
-<pre>
-git init
-git add .
-git commit -m 'First Commit'
-git remote add origin https://github.com/yourUserName/projectname.git
-git push -u origin master
-</pre>
-1. Now you should be able to see your project files in the github.com browser window.
 
 
 
