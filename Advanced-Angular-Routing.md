@@ -207,7 +207,7 @@ The <a href="https://github.com/angular-ui/ui-router">AngularUI Router</a> is a 
 <p> First include the library after you include Angular in your html file.
 
 ```html
-  <script src="//angular-ui.github.io/ui-router/release/angular-ui-router.js"></script>
+  <script src="//cdnjs.cloudflare.com/ajax/libs/angular-ui-router/0.2.10/angular-ui-router.js"></script>
 ```
 
 And modify your app.js script to include the router.
